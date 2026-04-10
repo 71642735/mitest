@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "verbatimModuleSyntax": false,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitAny": false,
+    "types": ["node", "jest"]
+  },
+  
+  "include": ["app.ts", "test.app.ts", "src/**/*.ts", "tests/**/*.ts", "swaggerOptions.ts"],
+  "exclude": ["node_modules", "dist", "coverage"]
+}
